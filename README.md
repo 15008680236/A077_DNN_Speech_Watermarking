@@ -44,8 +44,8 @@ pip install -r requirements.txt
 
 已训练完成的 4 组最佳模型权重（单独存放于项目外部 `models/` 或通过网盘下载）：
 
-- **网盘链接**：`<请填写百度网盘分享链接>`（提取码：`<请填写>`）
-- 下载或拷贝后，请将权重放入代码目录预留的 **`checkpoints/`** 放置点，使路径满足：
+- **网盘链接**：https://pan.baidu.com/s/1b4hZTfPB80rMqHlJkqtbJw?pwd=7dax 
+- 下载后，请将权重放入代码目录预留的 **`checkpoints/`** 放置点，使路径满足：
   - `checkpoints/A-V1/best.pt`
   - `checkpoints/A-V2/best.pt`
   - `checkpoints/B/best.pt`
